@@ -23,6 +23,10 @@ manifest:
       remote: urob
       revision: main
 
+    - name: zmk-leader-key
+      remote: urob
+      revision: main
+
     - name: zmk-tri-state
       remote: urob
       revision: main
