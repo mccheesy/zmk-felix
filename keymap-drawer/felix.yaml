@@ -79,9 +79,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '|'
+  - Ctl+Q
+  - Sft+LALT
+  - '&swapper'
   - {t: ▽, type: trans}
   - {t: qwerty, h: toggle}
   - HOME
@@ -104,8 +104,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - \
+  - Gui+LEFT
+  - Gui+RIGHT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: colemak, h: toggle}
@@ -484,6 +484,8 @@ combos:
   k: Gui+SPACE
 - p: [31, 33]
   k: Gui+SPACE
+- p: [26, 27]
+  k: '&swapper'
 - p: [0, 1, 2]
   k: {t: colemak, h: toggle}
 - p: [1, 2, 3]
