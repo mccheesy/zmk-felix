@@ -81,8 +81,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Sft+TAB
-  - Gui+SPACE
   - '&swpr'
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - HOME
   - PG DN
