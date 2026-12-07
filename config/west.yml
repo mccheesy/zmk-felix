@@ -4,6 +4,8 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: mctechnology17
+      url-base: https://github.com/mctechnology17
     - name: urob
       url-base: https://github.com/urob
   projects:
@@ -14,6 +16,9 @@ manifest:
       remote: urob
     - name: zmk-leader-key
       remote: urob
+    - name: zmk-nice-oled
+      remote: mctechnology17
+      revision: zmk-v0.4
     - name: zmk-tri-state
       remote: urob
   self:

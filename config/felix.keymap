@@ -417,11 +417,11 @@
         navigation {
             display-name = "nav";
             bindings = <
-&trans  &trans    &trans       &trans         &trans     &trans                  &trans     &trans         &trans     &trans     &trans   &trans
-&trans  &trans    &kp LS(TAB)  &kp LG(SPACE)  &swpr      &trans                  &kp HOME   &kp PG_DN      &kp PG_UP  &kp END    &kp INS  &trans
-&trans  &sk LGUI  &sk LALT     &sk LCTRL      &sk LSHFT  &trans                  &kp LEFT   &kp DOWN       &kp UP     &kp RIGHT  &trans   &trans
-&trans  &trans    &trans       &kp BSLH       &trans     &trans  &trans  &trans  &kp PSCRN  &kp RC(PSCRN)  &trans     &trans     &trans   &trans
-&trans  &trans    &trans       &trans         &trans     &trans  &trans  &trans  &trans     &trans         &trans     &trans     &trans   &trans
+&trans  &trans    &trans       &trans     &trans     &trans                  &trans     &trans         &trans     &trans     &trans   &trans
+&trans  &trans    &kp LS(TAB)  &swpr      &trans     &trans                  &kp HOME   &kp PG_DN      &kp PG_UP  &kp END    &kp INS  &trans
+&trans  &sk LGUI  &sk LALT     &sk LCTRL  &sk LSHFT  &trans                  &kp LEFT   &kp DOWN       &kp UP     &kp RIGHT  &trans   &trans
+&trans  &trans    &trans       &kp BSLH   &trans     &trans  &trans  &trans  &kp PSCRN  &kp RC(PSCRN)  &trans     &trans     &trans   &trans
+&trans  &trans    &trans       &trans     &trans     &trans  &trans  &trans  &trans     &trans         &trans     &trans     &trans   &trans
             >;
         };
 
